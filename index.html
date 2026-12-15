@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opinie | HvanA</title>
+    <!-- Gezamenlijke HvanA styleguide -->
+    <link rel="stylesheet" href="https://m1riale.github.io/look-and-feel-styleguide/styleguide.css">
+    <!-- Mijn eigen CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <a href="index.html" class="logo">
+        <img src="assets/hvana-logo.png" alt="HvanA">
+      </a>
+
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="#">Nieuws</a>
+        <a href="#">Video</a>
+        <a href="#">Columns</a>
+        <a href="index.html" aria-current="page">Opinie</a>
+        <a href="#">Podcast</a>
+      </nav>
+
+      <div class="header-icons">
+        <!-- Dark mode -->
+        <input type="checkbox" id="dark-mode" class="theme-checkbox">
+        <label for="dark-mode" class="theme-toggle">
+          <span class="moon-icon" aria-hidden="true">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"/>
+  </svg>
+</span>
+          <span class="sun-icon" aria-hidden="true">☀</span>
+          <span class="visually-hidden">Donkere modus</span>
+        </label>
+
+        <a href="#article-search" class="search-icon" aria-label="Zoek artikelen">⌕</a>
+
+        <button
+          type="button"
+          class="menu-icon"
+          aria-label="Open navigatiemenu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobiele navigatie -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobiele navigatie" hidden>
+      <a href="#">Nieuws</a>
+      <a href="#">Video</a>
+      <a href="#">Columns</a>
+      <a href="index.html" aria-current="page">Opinie</a>
+      <a href="#">Podcast</a>
+    </nav>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <h1>Opinie</h1>
+      </section>
+
+      <!-- UITGELICHT ARTIKEL -->
+      <article class="featured">
+        <img
+          src="assets/dansen.png"
+          alt="Studenten die dansen in een dansstudio"
+        >
+
+        <div class="featured-content">
+          <p class="category">Opinie</p>
+
+          <h2>
+            ‘Ga dansen. Acteren. Zingen. Doe iets waarvan je denkt:
+            absoluut niets voor mij’
+          </h2>
+
+          <p>
+            Studenten moeten elkaar ook buiten de muren van de hogeschool
+            opzoeken, vindt CREA-directeur Dennis van Galen.
+          </p>
+
+          <a href="#" aria-label="Lees artikel: Ga dansen. Acteren. Zingen.">
+            Lees artikel &rarr;
+          </a>
+        </div>
+      </article>
+
+      <!-- MEER OPINIE -->
+      <section class="opinions" id="artikelen">
+        <div class="section-heading">
+          <h2>Meer opinie</h2>
+          <a href="#artikelen">Alle opinieartikelen &rarr;</a>
+        </div>
+
+        <!-- ZOEKEN EN FILTEREN -->
+        <div class="article-tools">
+          <label for="article-search">Zoek een opinieartikel</label>
+          <input
+            type="search"
+            id="article-search"
+            placeholder="Zoek bijvoorbeeld op collegegeld..."
+          >
+
+          
+          <!-- Filterknop -->
+          <button type="button" class="filter-button">
+            Filters
+          </button>
+
+          <!-- Filtervenster -->
+          <section class="filter-window">
+            <h3>Filters</h3>
+
+            <button type="button" class="close-filter" aria-label="Sluit filters">
+              ×
+            </button>
+
+            <label>
+              <input type="checkbox" value="onderwijs">
+              Onderwijs
+            </label>
+
+            <label>
+              <input type="checkbox" value="studentenleven">
+              Studentenleven
+            </label>
+
+            <label>
+              <input type="checkbox" value="bestuur">
+              Bestuur
+            </label>
+
+            <label>
+              <input type="checkbox" value="duurzaamheid">
+              Duurzaamheid
+            </label>
+
+            <button type="button" class="apply-filter">
+              Toepassen
+            </button>
+          </section>
+
+
+          <p id="article-count" aria-live="polite"></p>
+        </div>
+
+        <!-- ARTIKELEN -->
+        <div class="article-grid">
+
+          <article class="article-card" data-category="studentenleven">
+            <label class="save-button">
+              <input type="checkbox" aria-label="Bewaar artikel over het WK 2026">
+              <span class="heart-empty" aria-hidden="true">♡</span>
+              <span class="heart-filled" aria-hidden="true">♥</span>
+            </label>
+
+            <div class="article-image">
+              <span class="tag">Mening</span>
+              <img
+                src="assets/wk-hva.png"
+                alt="Studenten spelen basketbal op een plein"
+              >
+            </div>
+
+            <h3>‘Het WK 2026 kan de HvA leren hoe verbondenheid werkt’</h3>
+          </article>
+
+          <article class="article-card" data-category="bestuur">
+            <label class="save-button">
+              <input type="checkbox" aria-label="Bewaar artikel over medezeggenschap">
+              <span class="heart-empty" aria-hidden="true">♡</span>
+              <span class="heart-filled" aria-hidden="true">♥</span>
+            </label>
+
+            <div class="article-image">
+              <span class="tag">Mening</span>
+              <img
+                src="assets/verkiezingen-hva.png"
+                alt="Persoon staat tussen verschillende pijlen"
+              >
+            </div>
+
+            <h3>
+              ‘Stel je verkiesbaar op de HvA, juist nu medezeggenschap
+              zo belangrijk is’
+            </h3>
+          </article>
+
+          <article class="article-card" data-category="onderwijs">
+            <label class="save-button">
+              <input type="checkbox" aria-label="Bewaar artikel over collegegeld">
+              <span class="heart-empty" aria-hidden="true">♡</span>
+              <span class="heart-filled" aria-hidden="true">♥</span>
+            </label>
+
+            <div class="article-image">
+              <span class="tag">Mening</span>
+              <img
+                src="assets/collegegeld.png"
+                alt="Illustratie van een brandende vlam"
+              >
+            </div>
+
+            <h3>‘Stop eens over die 2.600 euro aan collegegeld’</h3>
+          </article>
+
+          <article class="article-card" data-category="onderwijs">
+            <label class="save-button">
+              <input type="checkbox" aria-label="Bewaar artikel over de studentenquête">
+              <span class="heart-empty" aria-hidden="true">♡</span>
+              <span class="heart-filled" aria-hidden="true">♥</span>
+            </label>
+
+            <div class="article-image">
+              <span class="tag">Mening</span>
+              <img
+                src="assets/studenten-enquete.png"
+                alt="Illustratie over vragen en antwoorden"
+              >
+            </div>
+
+            <h3>
+              ‘Waarom meedoen aan de Nationale Studenten Enquête
+              wél belangrijk is’
+            </h3>
+          </article>
+
+          <article class="article-card" data-category="bestuur">
+            <label class="save-button">
+              <input type="checkbox" aria-label="Bewaar artikel over AI bij bestuurskunde">
+              <span class="heart-empty" aria-hidden="true">♡</span>
+              <span class="heart-filled" aria-hidden="true">♥</span>
+            </label>
+
+            <div class="article-image">
+              <span class="tag">Bestuur</span>
+              <img
+                src="assets/bestuurskunde-ai.png"
+                alt="Persoon gebruikt een telefoon met AI"
+              >
+            </div>
+
+            <h3>
+              ‘We leren bij bestuurskunde veel te weinig over de omgang met AI’
+            </h3>
+          </article>
+
+          <article class="article-card" data-category="onderwijs">
+            <label class="save-button">
+              <input type="checkbox" aria-label="Bewaar artikel over opleidingskwaliteit">
+              <span class="heart-empty" aria-hidden="true">♡</span>
+              <span class="heart-filled" aria-hidden="true">♥</span>
+            </label>
+
+            <div class="article-image">
+              <span class="tag">Mening</span>
+              <img
+                src="assets/opleidingskwaliteit.png"
+                alt="Persoon vult een vragenlijst in"
+              >
+            </div>
+
+            <h3>
+              ‘Zeg nee tegen de NSE: dit onderzoek zegt niets over
+              de kwaliteit van jouw opleiding’
+            </h3>
+          </article>
+
+        </div>
+
+        <!-- PAGINANUMMERS -->
+<nav class="pagination" aria-label="Artikelenpagina's">
+  <span aria-current="page">1</span>
+  <span>2</span>
+  <span>3</span>
+  <span class="extra-page">4</span>
+  <span class="extra-page">5</span>
+  <span class="dots" aria-hidden="true">…</span>
+  <span aria-hidden="true">›</span>
+</nav>
+      </section>
+
+      <!-- NIEUWSBRIEF -->
+      <section class="newsletter">
+        <div class="newsletter-content">
+          <h2>Niks meer missen van HvanA?</h2>
+
+          <form>
+            <label for="first-name">Voornaam</label>
+            <input
+              type="text"
+              id="first-name"
+              name="first-name"
+              autocomplete="given-name"
+              required
+            >
+
+            <label for="email">E-mailadres</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+            >
+
+            <button type="submit">Mis geen updates!</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-links">
+        <div>
+          <a href="#">Over HvanA</a>
+          <a href="#">Auteurs</a>
+          <a href="https://hvana.nl/over-hvana/colofon">Redactie en organisatie</a>
+        </div>
+
+        <div>
+          <a href="#">Privacyverklaring</a>
+          <a href="#">Cookievoorkeuren</a>
+          <a href="#">Adverteren</a>
+          <a href="#">Werken bij HvanA</a>
+        </div>
+      </div>
+
+      <div class="footer-logo">
+  <img src="assets/hvana_logo_wit.png" alt="HvanA">
+</div>
+
+      <div class="footer-contact">
+        <a href="mailto:info@hvana.nl">info@hvana.nl</a>
+        
+<div class="social-links">
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/hvana_nl/" aria-label="HvanA op Instagram">
+    <svg viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="18" cy="6" r="1.2" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <!-- YouTube -->
+  <a href="https://www.youtube.com/c/HvanA" aria-label="HvanA op YouTube">
+    <svg viewBox="0 0 24 24">
+      <rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/>
+      <path d="M10 9 L16 12 L10 15 Z" fill="#111"/>
+    </svg>
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/company/hvana/" aria-label="HvanA op LinkedIn">
+    <svg viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="2" fill="currentColor"/>
+      <circle cx="7" cy="8" r="1.5" fill="#111"/>
+      <path d="M6 11 V18 M11 18 V11 M11 14 C11 10 18 10 18 14 V18" stroke="#111" stroke-width="2" fill="none"/>
+    </svg>
+  </a>
+
+  </div>
+
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
