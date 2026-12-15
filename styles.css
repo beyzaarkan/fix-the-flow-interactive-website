@@ -267,23 +267,54 @@ input:focus-visible {
 
 /* FILTERS */
 
-.filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
+.filter-button {
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--primary-color);
+  border-radius: 2rem;
+  background-color: white;
+  color: var(--primary-color);
+}
 
-  & button {
-    padding: 0.7rem 1rem;
-    border: 1px solid var(--primary-color);
-    border-radius: 2rem;
-    background-color: white;
-    color: var(--primary-color);
+.filter-window {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 400px;
+  padding: 1.5rem;
+  background-color: white;
+  color: #111;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  z-index: 10;
+}
 
-    &.active {
-      background-color: var(--primary-color);
-      color: white;
-    }
-  }
+.filter-window.open {
+  display: block;
+}
+
+.close-filter {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+}
+
+.filter-window label {
+  margin-bottom: 1rem;
+}
+
+.apply-filter {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
 }
 
 
