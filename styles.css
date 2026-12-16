@@ -680,7 +680,7 @@ body:has(#dark-mode:checked) {
     position: relative;
     width: 90%;
     max-width: 90rem;
-    margin: -2rem auto 0;
+    margin: 2rem auto 0;
     grid-template-columns: 1.4fr 1fr;
 
     & > img {
