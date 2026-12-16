@@ -29,3 +29,39 @@ let closeFilter = document.querySelector(".close-filter");
 closeFilter.addEventListener("click", function() {
   filterWindow.classList.remove("open");
 });
+
+// Elementen selecteren voor het filteren
+let applyButton = document.querySelector(".apply-filter");
+let articles = document.querySelectorAll(".article-card");
+let checkboxes = document.querySelectorAll(".filter-window input");
+
+console.log(articles);
+console.log(checkboxes);
+
+// Luisteren naar een klik op Toepassen
+applyButton.addEventListener("click", function() {
+
+  let selectedCategories = [];
+
+  // Aangevinkte categorieën verzamelen
+  checkboxes.forEach(function(checkbox) {
+    if (checkbox.checked) {
+      selectedCategories.push(checkbox.value);
+    }
+  });
+
+  console.log(selectedCategories);
+
+  // Artikelen tonen of verbergen
+  articles.forEach(function(article) {
+    if (selectedCategories.length === 0 || selectedCategories.includes(article.dataset.category)) {
+      article.hidden = false;
+    } else {
+      article.hidden = true;
+    }
+  });
+
+  // Filtervenster sluiten
+  filterWindow.classList.remove("open");
+
+});
