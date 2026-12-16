@@ -5,7 +5,10 @@ menuButton.addEventListener("click", () => {
   const isOpen = menuButton.getAttribute("aria-expanded") === "true";
 
   menuButton.setAttribute("aria-expanded", String(!isOpen));
-  menuButton.setAttribute("aria-label", isOpen ? "Open navigatiemenu" : "Sluit navigatiemenu");
+  menuButton.setAttribute(
+    "aria-label",
+    isOpen ? "Open navigatiemenu" : "Sluit navigatiemenu",
+  );
 
   mobileNav.hidden = isOpen;
 });
@@ -15,18 +18,16 @@ let filterButton = document.querySelector(".filter-button");
 let filterWindow = document.querySelector(".filter-window");
 
 // Stap 2: Luisteren naar een klik
-filterButton.addEventListener("click", function() {
-
+filterButton.addEventListener("click", function () {
   // Stap 3: Filtervenster openen of sluiten
   filterWindow.classList.toggle("open");
-
 });
 
 // Sluitknop selecteren
 let closeFilter = document.querySelector(".close-filter");
 
 // Filtervenster sluiten bij een klik
-closeFilter.addEventListener("click", function() {
+closeFilter.addEventListener("click", function () {
   filterWindow.classList.remove("open");
 });
 
@@ -34,17 +35,17 @@ closeFilter.addEventListener("click", function() {
 let applyButton = document.querySelector(".apply-filter");
 let articles = document.querySelectorAll(".article-card");
 let checkboxes = document.querySelectorAll(".filter-window input");
+let articleCount = document.querySelector("#article-count");
 
 console.log(articles);
 console.log(checkboxes);
 
 // Luisteren naar een klik op Toepassen
-applyButton.addEventListener("click", function() {
-
+applyButton.addEventListener("click", function () {
   let selectedCategories = [];
 
   // Aangevinkte categorieën verzamelen
-  checkboxes.forEach(function(checkbox) {
+  checkboxes.forEach(function (checkbox) {
     if (checkbox.checked) {
       selectedCategories.push(checkbox.value);
     }
@@ -53,15 +54,22 @@ applyButton.addEventListener("click", function() {
   console.log(selectedCategories);
 
   // Artikelen tonen of verbergen
-  articles.forEach(function(article) {
-    if (selectedCategories.length === 0 || selectedCategories.includes(article.dataset.category)) {
+  let count = 0;
+
+  articles.forEach(function (article) {
+    if (
+      selectedCategories.length === 0 ||
+      selectedCategories.includes(article.dataset.category)
+    ) {
       article.hidden = false;
+      count++;
     } else {
       article.hidden = true;
     }
   });
 
+  articleCount.textContent = count + " artikelen gevonden";
+
   // Filtervenster sluiten
   filterWindow.classList.remove("open");
-
 });

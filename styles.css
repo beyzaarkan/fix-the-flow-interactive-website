@@ -57,7 +57,6 @@ input:focus-visible {
   border: 0;
 }
 
-
 /* HEADER - MOBILE FIRST */
 
 .site-header {
@@ -123,7 +122,6 @@ input:focus-visible {
   font-weight: bold;
 }
 
-
 /* DARK MODE KNOP */
 
 .theme-checkbox {
@@ -156,7 +154,6 @@ input:focus-visible {
   box-shadow: 0 0 0 3px #111;
 }
 
-
 /* HERO */
 
 .hero {
@@ -170,7 +167,6 @@ input:focus-visible {
     line-height: 1;
   }
 }
-
 
 /* UITGELICHT ARTIKEL */
 
@@ -217,7 +213,6 @@ input:focus-visible {
   text-transform: uppercase;
 }
 
-
 /* MEER OPINIE */
 
 .opinions {
@@ -263,7 +258,6 @@ input:focus-visible {
 #article-count {
   margin-top: 1rem;
 }
-
 
 /* FILTERS */
 
@@ -317,7 +311,6 @@ input:focus-visible {
   border-radius: 4px;
 }
 
-
 /* ARTIKELKAARTEN */
 
 .article-grid {
@@ -366,7 +359,6 @@ input:focus-visible {
   font-weight: bold;
   text-transform: uppercase;
 }
-
 
 /* HARTJES */
 
@@ -419,7 +411,6 @@ input:focus-visible {
   display: none;
 }
 
-
 /* PAGINANUMMERS - MOBILE FIRST */
 
 .pagination {
@@ -458,7 +449,6 @@ input:focus-visible {
     }
   }
 }
-
 
 /* NIEUWSBRIEF */
 
@@ -500,7 +490,6 @@ input:focus-visible {
   max-width: 90rem;
   margin: 0 auto;
 }
-
 
 /* FOOTER */
 
@@ -624,7 +613,6 @@ body:has(#dark-mode:checked) {
   }
 }
 
-
 /* TABLET */
 
 @media (min-width: 600px) {
@@ -633,7 +621,6 @@ body:has(#dark-mode:checked) {
   }
 }
 
-
 /* DESKTOP */
 
 @media (min-width: 800px) {
@@ -641,7 +628,7 @@ body:has(#dark-mode:checked) {
     padding: 1rem 5%;
   }
 
-    .main-nav {
+  .main-nav {
     display: flex;
     align-items: center;
     gap: 2rem;
@@ -671,7 +658,7 @@ body:has(#dark-mode:checked) {
     padding: 5rem 5%;
   }
 
-    .featured {
+  .featured {
     position: relative;
     width: 90%;
     max-width: 90rem;
@@ -709,7 +696,7 @@ body:has(#dark-mode:checked) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-    .newsletter {
+  .newsletter {
     padding: 4rem 5%;
 
     & form {
@@ -792,4 +779,3 @@ body:has(#dark-mode:checked) {
   width: 160px;
   height: auto;
 }
-
