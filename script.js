@@ -36,6 +36,7 @@ let applyButton = document.querySelector(".apply-filter");
 let articles = document.querySelectorAll(".article-card");
 let checkboxes = document.querySelectorAll(".filter-window input");
 let articleCount = document.querySelector("#article-count");
+let activeFilters = document.querySelector(".active-filters");
 
 console.log(articles);
 console.log(checkboxes);
@@ -52,6 +53,28 @@ applyButton.addEventListener("click", function () {
   });
 
   console.log(selectedCategories);
+
+  // Oude filterlabels verwijderen
+activeFilters.innerHTML = "";
+
+// Geselecteerde filterlabels aanmaken
+selectedCategories.forEach(function (category) {
+  let button = document.createElement("button");
+  button.textContent = category + " ×";
+
+  // Filter verwijderen bij een klik
+  button.addEventListener("click", function () {
+    checkboxes.forEach(function (checkbox) {
+      if (checkbox.value === category) {
+        checkbox.checked = false;
+      }
+    });
+
+    applyButton.click();
+  });
+
+  activeFilters.appendChild(button);
+});
 
   // Artikelen tonen of verbergen
   let count = 0;
