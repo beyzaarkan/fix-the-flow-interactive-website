@@ -9,3 +9,23 @@ menuButton.addEventListener("click", () => {
 
   mobileNav.hidden = isOpen;
 });
+
+// Stap 1: Elementen selecteren
+let filterButton = document.querySelector(".filter-button");
+let filterWindow = document.querySelector(".filter-window");
+
+// Stap 2: Luisteren naar een klik
+filterButton.addEventListener("click", function() {
+
+  // Stap 3: Filtervenster openen of sluiten
+  filterWindow.classList.toggle("open");
+
+});
+
+// Sluitknop selecteren
+let closeFilter = document.querySelector(".close-filter");
+
+// Filtervenster sluiten bij een klik
+closeFilter.addEventListener("click", function() {
+  filterWindow.classList.remove("open");
+});
