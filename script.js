@@ -54,6 +54,12 @@ applyButton.addEventListener("click", function () {
 
   console.log(selectedCategories);
 
+  if (selectedCategories.length > 0) {
+  filterButton.textContent = "Filters (" + selectedCategories.length + ")";
+} else {
+  filterButton.textContent = "Filters";
+}
+
   // Oude filterlabels verwijderen
 activeFilters.innerHTML = "";
 
