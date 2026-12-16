@@ -311,6 +311,24 @@ input:focus-visible {
   border-radius: 4px;
 }
 
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+
+  & button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 2rem;
+    padding: 0.5rem 1rem;
+    min-height: 44px;
+    text-transform: capitalize;
+    cursor: pointer;
+  }
+}
+
 /* ARTIKELKAARTEN */
 
 .article-grid {
