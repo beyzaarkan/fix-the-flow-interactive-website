@@ -61,6 +61,8 @@ activeFilters.innerHTML = "";
 selectedCategories.forEach(function (category) {
   let button = document.createElement("button");
   button.textContent = category + " ×";
+  button.setAttribute("aria-label", "Verwijder filter " + category);
+  filterButton.focus();
 
   // Filter verwijderen bij een klik
   button.addEventListener("click", function () {
